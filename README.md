@@ -64,6 +64,9 @@ Berikut struktur folder utama repository:
 ├── .idea/
 │   └── Konfigurasi project Android Studio
 │
+├── Database/
+│   └── Dokumentasi tampilan database
+|
 ├── Screenshot/
 │   └── Dokumentasi tampilan aplikasi
 │
