@@ -5,44 +5,42 @@
 - Nama: Syahrul Haris Wijaya
 - NIM: 2305101021
 - Kelas: 7B
-- Program Studi: [Program Studi]
+- Program Studi: Teknik Informatika
 - Mata Kuliah: Pemrograman Mobile
-- Tahun Akademik: [Tahun Akademik]
+- Tahun Akademik: 2026/2027
 
 ## Deskripsi Proyek
 
-Aplikasi Bank Sampah RT 26 RW 08 Winongo merupakan aplikasi berbasis mobile yang dikembangkan untuk membantu proses pengelolaan bank sampah secara digital.
+Aplikasi Bank Sampah RT 26 RW 08 Winongo merupakan aplikasi berbasis mobile yang dikembangkan untuk membantu mengingatkan pengumpulan sampah ke bank sampah.
 
-Aplikasi ini bertujuan untuk mempermudah pengelolaan kegiatan bank sampah yang sebelumnya dapat dilakukan secara manual, sehingga proses pengelolaan data menjadi lebih terstruktur dan efisien.
+Aplikasi ini bertujuan untuk mempermudah mengingatkan warga RT26 RW08 untuk mengumpulkan sampah ke bank sampah yang sebelumnya mengingatkan pengumpulan sampah lewat Whatsapp, sehingga proses pengelolaan data menjadi lebih terstruktur dan efisien.
 
-Dengan adanya aplikasi ini, diharapkan pengelolaan bank sampah di lingkungan RT 26 RW 08 Winongo dapat berjalan lebih mudah, praktis, dan terorganisir.
+Dengan adanya aplikasi ini, diharapkan pengumpulan bank sampah di lingkungan RT 26 RW 08 Winongo dapat berjalan lebih mudah, praktis, dan terorganisir.
 
 ## Fitur Aplikasi
 
-1. Pengelolaan data bank sampah.
-2. Pengelolaan informasi jenis dan harga sampah.
-3. Pencatatan data dan transaksi sampah.
+1. Pencatatan dan pengelolaan data tanggal pengumpulan sampah.
+2. Pengelolaan informasi harga sampah apabila sudah dijual ke pengepul sampah.
+3. Pencatatan dan pengelolaan data warga RT26 RW08 dan data pengurus RT.
 4. Penyimpanan dan pengelolaan data menggunakan Firebase.
-
-*Catatan: Daftar fitur perlu disesuaikan kembali dengan fitur yang benar-benar tersedia di dalam aplikasi.*
 
 ## Teknologi yang Digunakan
 
 ### Mobile
-- Bahasa Pemrograman: [Perlu disesuaikan dengan source code]
+- Bahasa Pemrograman: Kotlin
 - Framework: Native Android
 - Tools: Android Studio
 - Build System: Gradle Kotlin DSL
 - Android SDK: Compile SDK 37, Minimum SDK 24
 
-### Backend (Jika ada)
+### Backend mmmm
 - Backend: Firebase
 - Layanan: Firebase Realtime Database
 - API: Firebase SDK
 
-### Database (Jika ada)
+### Database
 - DBMS: Firebase Realtime Database
-- Nama Database: Bank Sampah RT 26 RW 08 Winongo (nama database perlu disesuaikan dengan konfigurasi Firebase).
+- Nama Database: BankSampah-RT26-Winongo.
 
 ## Arsitektur Aplikasi
 
