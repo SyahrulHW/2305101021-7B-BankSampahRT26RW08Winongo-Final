@@ -33,7 +33,7 @@ Dengan adanya aplikasi ini, diharapkan pengumpulan bank sampah di lingkungan RT 
 - Build System: Gradle Kotlin DSL
 - Android SDK: Compile SDK 37, Minimum SDK 24
 
-### Backend mmmm
+### Backend
 - Backend: Firebase
 - Layanan: Firebase Realtime Database
 - API: Firebase SDK
